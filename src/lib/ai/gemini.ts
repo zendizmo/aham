@@ -6,9 +6,9 @@ if (!process.env.GEMINI_API_KEY) {
 
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
-// Chat model - Gemini 2.5 Flash (stable production model)
+// Chat model - Gemini 3 Flash (preview, latest stable). 2.5 deprecated 2026-04.
 export const chatModel = genAI.getGenerativeModel({
-  model: "gemini-2.5-flash",
+  model: "gemini-3-flash-preview",
   safetySettings: [
     {
       category: HarmCategory.HARM_CATEGORY_HARASSMENT,

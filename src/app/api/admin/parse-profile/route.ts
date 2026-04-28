@@ -101,9 +101,9 @@ export async function POST(request: NextRequest) {
     const isLinkedIn = parsedUrl.hostname.includes("linkedin.com");
     const isGitHub = parsedUrl.hostname.includes("github.com");
 
-    // Use Gemini 2.5 Flash with Google Search grounding for live data
+    // Use Gemini 3 Flash with Google Search grounding for live data (2.5 deprecated 2026-04)
     const model = genAI.getGenerativeModel({
-      model: "gemini-2.5-flash",
+      model: "gemini-3-flash-preview",
       generationConfig: {
         temperature: 0.2, // Lower temperature for more factual extraction
         maxOutputTokens: 8192,

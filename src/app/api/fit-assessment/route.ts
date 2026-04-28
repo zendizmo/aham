@@ -46,7 +46,7 @@ export const POST = withRateLimit(RATE_LIMITS.fitAssessment, async (request: Nex
       .insert(tokenUsage)
       .values({
         date: today,
-        model: "gemini-2.0-flash-exp",
+        model: "gemini-3-flash-preview",
         operation: "fit-assessment",
         promptTokens,
         completionTokens,

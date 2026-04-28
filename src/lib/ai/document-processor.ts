@@ -126,7 +126,7 @@ export async function extractTextFromDocument(
   fileUri: string,
   mimeType: string
 ): Promise<string> {
-  const model = getGenAI().getGenerativeModel({ model: "gemini-2.0-flash-exp" });
+  const model = getGenAI().getGenerativeModel({ model: "gemini-3-flash-preview" });
 
   const isDataUri = fileUri.startsWith("data:");
 
@@ -182,7 +182,7 @@ export async function processDocument(
   summary: string;
   sections: Array<{ title: string; content: string }>;
 }> {
-  const model = getGenAI().getGenerativeModel({ model: "gemini-2.0-flash-exp" });
+  const model = getGenAI().getGenerativeModel({ model: "gemini-3-flash-preview" });
 
   const isDataUri = fileUri.startsWith("data:");
 

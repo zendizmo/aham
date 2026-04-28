@@ -119,7 +119,7 @@ export const POST = withRateLimit(RATE_LIMITS.chat, async (request: NextRequest)
       .insert(tokenUsage)
       .values({
         date: today,
-        model: "gemini-2.0-flash-exp",
+        model: "gemini-3-flash-preview",
         operation: "chat",
         promptTokens,
         completionTokens,

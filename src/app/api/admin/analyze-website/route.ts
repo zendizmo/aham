@@ -38,9 +38,9 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "Invalid URL" }, { status: 400 });
     }
 
-    // Use Gemini 2.5 Flash with Google Search grounding
+    // Use Gemini 3 Flash with Google Search grounding (2.5 deprecated 2026-04)
     const model = genAI.getGenerativeModel({
-      model: "gemini-2.5-flash",
+      model: "gemini-3-flash-preview",
       generationConfig: {
         temperature: 0.3,
         maxOutputTokens: 2048,
